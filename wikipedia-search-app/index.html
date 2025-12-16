@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wikipedia Search</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="wiki-search-header text-center">
+            <img class="wiki-logo" src="./Wikipedia_Logo.png" alt="Wikipedia Logo" />
+            <br />
+            <input
+                type="search"
+                id="searchInput"
+                class="search-input w-100"
+                placeholder="Type a keyword and press Enter to search" />
+        </div>
+
+        <!-- Spinner -->
+        <div class="d-none" id="spinner">
+            <div class="d-flex justify-content-center">
+                <div class="spinner-border" role="status"></div>
+            </div>
+        </div>
+
+        <!-- Results -->
+        <div class="search-results" id="searchResults"></div>
+    </div>
+
+    <!-- Your JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>
+
